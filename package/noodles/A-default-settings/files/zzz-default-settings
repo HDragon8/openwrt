@@ -27,9 +27,6 @@ uci commit dropbear
 sed -i 's,https\?://downloads.openwrt.org,https://mirrors.cernet.edu.cn/openwrt,g' /etc/apk/repositories.d/distfeeds.list 2>/dev/null
 sed -i 's,https\?://downloads.openwrt.org,https://mirrors.cernet.edu.cn/openwrt,g' /etc/opkg/distfeeds.conf 2>/dev/null
 
-#package-manager
-[ -f /usr/libexec/package-manager-call ] && sed -i 's/action="add"/action="add --allow-untrusted"/g' /usr/libexec/package-manager-call
-
 #uhttpd 设置
 #uci set uhttpd.main.rfc1918_filter=0
 #uci set uhttpd.main.redirect_https=0
