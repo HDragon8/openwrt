@@ -27,14 +27,13 @@ define Package/A-default-settings
 endef
 
 define Package/A-default-settings/description
-	LuCI Chinese, status links, system default config.
+	noodlesOS system default config.
 endef
 
 define Build/Compile
 endef
 
 define Package/A-default-settings/install
-	$(CP) ./noodles/* $(1)/
 	$(INSTALL_DIR) $(1)/etc/uci-defaults
 	$(INSTALL_BIN) ./files/zzz-default-settings $(1)/etc/uci-defaults/99-default-settings
 	$(INSTALL_DIR) $(1)/usr/lib/lua/luci/i18n
