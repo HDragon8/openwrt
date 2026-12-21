@@ -20,11 +20,11 @@ PKG_MAINTAINER:=Steven Barth <steven@midlink.org>
 PKG_LICENSE:=GPL-2.0-or-later
 PKG_LICENSE_FILES:=COPYING
 
-PKG_FIXUP:=autoreconf
 PKG_INSTALL:=1
 PKG_BUILD_PARALLEL:=1
 PKG_BUILD_FLAGS:=lto
 
+PKG_FIXUP:=autoreconf
 include $(INCLUDE_DIR)/package.mk
 
 DISABLE_NLS:=
