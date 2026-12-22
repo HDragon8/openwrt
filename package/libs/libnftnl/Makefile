@@ -24,6 +24,7 @@ PKG_INSTALL:=1
 PKG_BUILD_PARALLEL:=1
 PKG_BUILD_FLAGS:=lto
 
+PKG_FIXUP:=autoreconf
 include $(INCLUDE_DIR)/package.mk
 
 DISABLE_NLS:=
